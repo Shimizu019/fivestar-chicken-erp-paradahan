@@ -1,4 +1,4 @@
-# FiveStar ERP — Paradahan Branch
+# Development of an Integrated Sales, Inventory, and Supplier Management System for Five Star Chicken – Tanza, Cavite, Paradahan Branch
 
 **Research Title:** ERP Module for Five Star Chicken – Paradahan Branch: An Integrated Sales, Inventory, and Supplier Management System
 
